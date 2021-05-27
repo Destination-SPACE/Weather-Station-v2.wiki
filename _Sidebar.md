@@ -4,4 +4,4 @@
 
 ## [Installing IDE](https://github.com/Destination-SPACE/Weather-Station/wiki/Experiments)
 * [Windows](https://github.com/Destination-SPACE/Weather-Station/wiki/Windows)
-* [Mac](https://github.com/Destination-SPACE/Weather-Station/wiki/MacOS)
+* [Mac](https://github.com/Destination-SPACE/Weather-Station/wiki/Downloading-Arduino-for-MacOS)
