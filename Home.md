@@ -20,41 +20,41 @@ Each kit comes with all the materials needed to get started with your Destinatio
 10. MicroSD card adapter
 11. Jumper wires
 
-<a href="url"><img src="https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/parts.png" align="center" width="500" ></a>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/parts.png)
 
 ## Section 1: Laying Out Components
 Breadboards are a common tool used to prototype electronic circuits. They have several *busses* that are used to electrically connect sets of sockets together to allow the current in the circuit to be distributed across several sockets. Below is an image of how these busses are connected on a standard 30 row breadboard. Each socket in a breadboard has a unique name using the corresponding column (a-j) and row (1-30). For example hole **c1** is located in the third column and in the first row. This convention will be used going forward.
 
-<p align="center"><img src="/assets/Breadboard_diagram.jpg" alt="Breadboard Diagram" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/Breadboard_diagram.jpg)
 
 Begin by grabbing your Seeeduino XIAO, BME280, OLED display, microSD card module, and breadboard. Orientate your breadboard with the the letters at the top as shown in the image below.
 
-<p align="center"><img src="/assets/IMG_8180.jpg" alt="Breadboard" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8180.jpg)
 
 Start by taking your Seeeduino XIAO and orientating it where the USB-C connector is facing away from you. Insert the **top left** pin into hole **c1** on your breadboard and the **top right** pin into the **g1** hole. Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8187-2.jpg" alt="XIAO in breadboard" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8187-2.jpg)
 
 Next take your OLED display and orientate it to where the pins are facing **your right**. Insert the **GND** pin into hole **h12** and insert the **SDA** pin into hole **h15**. Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8188.jpg" alt="OLED in breadboard" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8188.jpg)
 
 Now take your BME280 sensor and orientate it to where the pins are facing **your left**. Insert the **GND** pin into hole **b20** and insert the **SCL** pin into hole **b23**. Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8189.jpg" alt="BME280 in breadboard" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8189.jpg)
 
 Finally take your microSD card module and orientate it to where the pins are facing **your right**. Using the image below of the pin layout insert the **GND** pin into hole **f25** and insert the **3v3** pin into hole **f30**. 
 
-<p align="center"><img src="/assets/IMG_8191.jpg" alt="microSD module pinout" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8191.jpg)
 
 Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8190.jpg" alt="microSD module in breadboard" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8190.jpg)
 
 ## Section 2: Wiring
 Next we will be wiring together your weather station. Each wire will connect a pin on a component to a corresponding pin on the XIAO microcontroller. The XIAO microcontroller uses several protocols and interfaces, if you would like to learn more about the XIAO and it's protocols click [here](https://github.com/Destination-SPACE/Weather-Station/edit/main/XIAO). Below is a schematic of how the wires are connected in this project. Do not worry if this is confusing, the steps below are more than enough to wire your weather station.
 
-<p align="center"><img src="/assets/schematic.png" alt="Schematic" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/schematic.jpg)
 
 ### OLED Display
 1. Connect a wire from hole **h2** (GND) to **i12** (GND)
@@ -64,7 +64,7 @@ Next we will be wiring together your weather station. Each wire will connect a p
 
 Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8192.jpg" alt="OLED wired" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8192.jpg)
 
 ### BME280 Sensor
 1. Connect a wire from hole **i2** (GND) to **a20** (GND)
@@ -76,7 +76,7 @@ Your breadboard should look like the image below.
 
 Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8193.jpg" alt="BME280 wired" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8193.jpg)
 
 ### MicroSD Card Module
 1. Connect a wire from hole **j2** (GND) to **g25** (GND)
@@ -88,7 +88,7 @@ Your breadboard should look like the image below.
 
 Your breadboard should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8194.jpg" alt="microSD module wired" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8194.jpg)
 
 Your weather station is now fully wired and ready to be programmed. In the next step we will upload code to your weather station
 
@@ -98,7 +98,7 @@ One of the benefits of using a XIAO as our microcontroller is that is supports a
 ### Entering Bootloader Mode
 To enter bootloader mode begin by connecting your weather to your computer using your USB-C cable. Next you must short the reset pins twice in succession as shown in the GIF below. Only shorting the reset pins once will reset the XIAO, starting the code from the begining.
 
-<p align="center"><img src="/assets/XIAO-reset.gif" alt="Entering Bootloader Mode" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/XIAO-reset.gif)
 
 ### Uploading Files to  the XIAO
 
@@ -114,17 +114,17 @@ Next we will begin by inserting the microSD card into the microSD card module on
 ### Inserting the MicroSD Card
 To insert the microSD card begin by orientating it to where the contacts are facing down and away from you. Then insert the card into the slot. The microSD card will only go in about halfway. Once the card is inserted the batteries can be connected. See the image below.
 
-<p align="center"><img src="/assets/IMG_8195.jpg" alt="microSD card" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8195.jpg)
 
 ### Connecting Battery Case
 
 The battery case is used to power the weather station when it is not connected to your computer. Begin by inserting your batteries in the correct orientation shown below. To connect the batteries to your weather station take the 1.25mm JST connector on your weather station and insert it into the matching JST receptacle. It should only connect in one direction, see GIF below. Take care when handling the JST connectors as to not damage the connections to the battery case or the XIAO.
 
-<p align="center"><img src="/assets/MVI_8202_3.gif" alt="Entering Bootloader Mode" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/MVI_8202_3.gif)
 
 Once your batteries are connected to your weather station you should notice that the OLED display lights up and begins displaying the data being collected. Your weather station should look like the image below.
 
-<p align="center"><img src="/assets/IMG_8168.jpg" alt="weather station + batteries" width="500" align="center"></p>
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8168.jpg)
 
 You have now successfully assembled and programmed your weather station. Below you can find example experiments, an introduction to interpreting your data, and coding your own custom programs for your Destination Weather Station. 
 
