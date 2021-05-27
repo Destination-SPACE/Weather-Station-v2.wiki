@@ -1,4 +1,3 @@
-# Programming the Seeeduino XIAO in Arduino IDE
 In addition to being able to read UF2 files the Seeeduino XIAO can also be programmed in the Arduino IDE. There are a few necessary steps that will be covered. The first step is to download Arduino IDE.
 
 ## Section 1: Downloading Arduino IDE
