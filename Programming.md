@@ -17,7 +17,7 @@ To program the XIAO you will need to download the Seeeduino board manager so IDE
 
 Seeeduino Board Manager URL: https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json
 
-<p align="center"><img src="/assets/boardManagers.PNG" alt="Arduino IDE Board Managers" align="center"></p>
+<p align="center"><img src="https://github.com/Destination-SPACE/Weather-Station/tree/main/assets/boardManagers.PNG" alt="Arduino IDE Board Managers" align="center"></p>
 
 - Wait for everything to finalize
 
@@ -25,7 +25,7 @@ Seeeduino Board Manager URL: https://files.seeedstudio.com/arduino/package_seeed
 To get the weather station working you will need to install code libraries to work with the BME280 sensor and the OLED display. Follow the instructions below.
 - In Arduino IDE navigate to **Tools > Manage Libraries...**. This will open the Library Manager window.
 
-<p align="center"><img src="/assets/libraryManager.PNG" alt="Arduino IDE Board Managers" align="center"></p>
+<p align="center"><img src="https://github.com/Destination-SPACE/Weather-Station/tree/main/assets/libraryManager.PNG" alt="Arduino IDE Board Managers" align="center"></p>
 
 - In the search box at the top enter Adafruit_SSD1306 spelled exactly this way.
 - Click Install
@@ -43,7 +43,7 @@ To upload code to your weather station follow the instructions below. You can mo
 - Open the [wxCodeExplained.ino](https://github.com/Destination-SPACE/Weather-Station/blob/main/Arduino-programming/wxCode_explained.ino) file in IDE.
 - Click Tools and make sure your settings are similar to the ones shown below. Your COM Port may be different. Make sure the one that has **(Seeeduino XIAO)** is selected.
 
-<p align="center"><img src="/assets/tools.PNG" alt="Arduino IDE Tools" align="center"></p>
+<p align="center"><img src="https://github.com/Destination-SPACE/Weather-Station/tree/main/assets/tools.PNG" alt="Arduino IDE Tools" align="center"></p>
 
 - Click the teal arrow near the top left to upload your code
 - Wait for the code to compile and upload. This will open your file manager and close it.
