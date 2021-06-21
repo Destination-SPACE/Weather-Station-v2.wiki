@@ -57,8 +57,8 @@ Next we will be wiring together your weather station. Each wire will connect a p
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/schematic.jpg)
 
 ### OLED Display
-1. Connect a wire from hole **h2** (GND) to **i12** (GND)
-2. Connect a wire from hole **h1** (5V) to **i13** (VCC)
+1. Connect a wire from hole **h1** (5V) to **i12** (VCC)
+2. Connect a wire from hole **h2** (GND) to **i13** (GND)
 3. Connect a wire from hole **b6** (SCL) to **i14** (SCL)
 4. Connect a wire from hole **b5** (SDA) to **i15** (SDA)
 
@@ -74,7 +74,7 @@ Your breadboard should look like the image below.
 
 * Please ensure all connections are correct. This sensor has minimal hardware on it and is susceptible to breaking easily if the power pins are connected to the microcontroller incorrectly.
 
-Your breadboard should look like the image below.
+Your breadboard should look similar to the image below.
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8193.jpg)
 
@@ -86,7 +86,7 @@ Your breadboard should look like the image below.
 5. Connect a wire from hole **b4** (D3) to **g29** (CS)
 6. Connect a wire from hole **i3** (3V3) to **g30** (3v3)
 
-Your breadboard should look like the image below.
+Your breadboard should similar to the image below.
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8194.jpg)
 
