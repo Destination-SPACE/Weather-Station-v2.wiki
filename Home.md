@@ -57,6 +57,7 @@ Next we will be wiring together your weather station. Each wire will connect a p
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/schematic.jpg)
 
 ### OLED Display
+* Note: Some of you may have an OLED display that is different from the instructions or images. Make sure to connect the **VCC** pin to hole **h1** on your breadboard and the **GND** pin to hole **h2**.
 1. Connect a wire from hole **h1** (5V) to **i12** (VCC)
 2. Connect a wire from hole **h2** (GND) to **i13** (GND)
 3. Connect a wire from hole **b6** (SCL) to **i14** (SCL)
