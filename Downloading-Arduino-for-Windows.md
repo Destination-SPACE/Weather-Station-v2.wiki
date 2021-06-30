@@ -18,4 +18,4 @@ These instructions are for installing Arduino IDE on Windows. Below are the deta
 - Open IDE
 - Return to the [Arduino page](https://github.com/Destination-SPACE/Weather-Station/edit/main/Arduino-programming)
 
-[DLL CH341 Driver for Windows](
+[DLL CH341 Driver for Windows](https://github.com/Destination-SPACE/Weather-Station/tree/main/code/CH341SER.EXE)
