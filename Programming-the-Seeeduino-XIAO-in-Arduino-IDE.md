@@ -27,7 +27,7 @@ To get the weather station working you will need to install code libraries to wo
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/libraryManager.PNG)
 
-- In the search box at the top enter Adafruit_SSD1306 spelled exactly this way.
+- In the search box at the top enter **Adafruit_SSD1306** spelled exactly this way.
 - Click Install
 
 - In the search box at the top enter **SparkFun BME280** spelled exactly this way including the space.
