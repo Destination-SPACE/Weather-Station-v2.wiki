@@ -18,6 +18,6 @@ To change the pressure to a different unit you will have to preform some basic m
 
 Below are other conversion factors. Switch the one you choose to use using the syntax above.
 
-mmHg: / 133.322
-inHg: / 3386.389
+mmHg: / 133.322 \n
+inHg: / 3386.389 \n
 atm: / 101325
