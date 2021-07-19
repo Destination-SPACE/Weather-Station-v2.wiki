@@ -38,8 +38,3 @@ Preform the same experiment following steps 1-3 above but in your freezer, and o
 1. Take your weather station with the batteries connected and put it in your bathroom while showering. This is a good way of increasing the ambient air humidity without wasting water.
 2. Record your results
 3. Preform the same steps as above, but use a hair dryer on the low setting. By using a hairdryer you drive off moisture and increase temperature.
-  
-## Experiment 4: Putting it all Together
-1. Upload the **overnightDataCollection.UF2** file to your weather station using the steps outlined **here**. This changes your weather station from collecting data every 3 seconds to every minute. 
-2. Take your weather station with the batteries connected and put it outside overnight if possible in an area where it is unlikely to be blown away or rained on. A good option is a covered porch or under a bucket or plastic container, make sure that air is allowed to freely circulate around the weather station.
-2. Use the data stored on your microSD card to review your results and preform data analytics.
