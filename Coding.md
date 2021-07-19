@@ -23,3 +23,6 @@ mmHg: / 133.322
 inHg: / 3386.389
 
 atm: / 101325
+
+## Changing file name
+To change the file name change **datalog.csv** at the beginning of **void loop* to the name you choose. Make sure the file is either .csv or .txt.
