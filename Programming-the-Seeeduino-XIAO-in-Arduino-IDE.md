@@ -17,6 +17,8 @@ Seeeduino Board Manager URL: https://files.seeedstudio.com/arduino/package_seeed
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/boardManagers.PNG)
 
 - Wait for everything to finalize
+- Go to Tools > Board: > Board Manager
+- Type in Seeed SAMD Boards
 
 ## Section 3: Installing Code Libraries
 To get the weather station working you will need to install code libraries to work with the BME280 sensor and the OLED display. Follow the instructions below.
