@@ -29,7 +29,7 @@ Preform the same experiment following steps 1-3 above but in your freezer, and o
   - T: Temperature (K)
   
   After solving for h you get the equation
-  ### h = ln(P<sub>0</sub>⋅P<sup>-1</sup>)⋅RT⋅(Mg)<sup>-1</sup>
+  ### h = ln(P⋅P<sub>0</sub><sup>-1</sup>)⋅RT⋅(Mg)<sup>-1</sup>
 
 4. Now enter your address into [this website](https://www.advancedconverter.com/map-tools/find-elevation-of-address) to get the actual elevation of your current location
 5. Does your calculated elevation roughly equal your actual elevation? Record your thoughts on why or why not.
