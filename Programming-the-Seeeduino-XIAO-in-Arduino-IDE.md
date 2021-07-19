@@ -30,12 +30,8 @@ To get the weather station working you will need to install code libraries to wo
 - In the search box at the top enter Adafruit_SSD1306 spelled exactly this way.
 - Click Install
 
-### Insert image of installing Adafruit_SSD1306
-
 - In the search box at the top enter **SparkFun BME280** spelled exactly this way including the space.
 - Click Install
-
-### Insert image of installing SparkFun BME280
 
 ## Section 4: Uploading Code
 To upload code to your weather station follow the instructions below. You can modify the code if you would like before uploading.
