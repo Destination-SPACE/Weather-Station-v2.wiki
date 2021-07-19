@@ -13,4 +13,5 @@ To change the units on the weather station there are a few steps to follow. If a
 To change the pressure to a different unit you will have to preform some basic math. To change **Pascals** to **Bars** then simply divide the pressure by 100,000 as shown below.
 
 ```myFile.print(BME.readFloatPressure(), 0 / 100000)```
+
 ```display.print(BME.readFloatPressure(), 0 / 100000)```
