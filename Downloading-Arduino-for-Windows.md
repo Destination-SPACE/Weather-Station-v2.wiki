@@ -18,4 +18,7 @@ These instructions are for installing Arduino IDE on Windows. Below are the deta
 - Open IDE
 - Return to the [Arduino page](https://github.com/Destination-SPACE/Weather-Station/edit/main/Arduino-programming)
 
+# Using Arduino Nano on Windows
+If you are using an Arduino Nano with Windows, such as with the robotic rover kit, then you may need to download a special driver in order for your computer to see it as a serial device. Click the link below to download the CH341 driver.
+
 [DLL CH341 Driver for Windows](https://github.com/Destination-SPACE/Weather-Station/tree/main/code/CH341SER.EXE)
