@@ -97,7 +97,9 @@ Your breadboard should similar to the image below.
 Your weather station is now fully wired and ready to be programmed. In the next step we will upload code to your weather station
 
 ## Section 3: Programming
-One of the benefits of using a XIAO as our microcontroller is that is supports a bootloader where you can drag and drop pre-compiled scripts onto it directly through your file manager like a flash drive! This makes getting started with the XIAO simple and can easily be done on Windows, Mac, and Chrome systems. In order to upload pre-compiled code to your XIAO you need to first put it in bootloader mode. 
+One of the benefits of using a XIAO as our microcontroller is that is supports a bootloader where you can drag and drop pre-compiled scripts onto it directly through your file manager like a flash drive! This makes getting started with the XIAO simple and can easily be done on Windows, Mac, and Chrome systems. In order to upload pre-compiled code to your XIAO you need to first put it in bootloader mode.
+
+* If you would like to program your weather station using Arduino IDE see [Setting up IDE](https://github.com/Destination-SPACE/Weather-Station-v2/wiki/Programming-the-Seeeduino-XIAO-in-Arduino-IDE)
 
 ### Entering Bootloader Mode
 To enter bootloader mode begin by connecting your weather to your computer using your USB-C cable. Next you must short the reset pins twice in succession as shown in the GIF below. Only shorting the reset pins once will reset the XIAO, starting the code from the beginning.
