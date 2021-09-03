@@ -52,7 +52,7 @@ Your breadboard should look like the image below.
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/IMG_8190.jpg)
 
 ## Section 2: Wiring
-Next we will be wiring together your weather station. Each wire will connect a pin on a component to a corresponding pin on the XIAO microcontroller. The XIAO microcontroller uses several protocols and interfaces, if you would like to learn more about the XIAO and it's protocols click [here](https://github.com/Destination-SPACE/Weather-Station/edit/main/XIAO). Below is a schematic of how the wires are connected in this project. Do not worry if this is confusing, the steps below are more than enough to wire your weather station.
+Next we will be wiring together your weather station. Each wire will connect a pin on a component to a corresponding pin on the XIAO microcontroller. The XIAO microcontroller uses several protocols and interfaces, if you would like to learn more about the XIAO click [here](https://wiki.seeedstudio.com/Seeeduino-XIAO/) and if you want to learn more about the SAMD21G18 microcontroller click [here](https://github.com/Destination-SPACE/Weather-Station-v2/blob/main/documents/ATSAMD21G18A-MU-Datasheet.pdf) for the datasheet. Below is a schematic of how the wires are connected in this project. Do not worry if this is confusing, the steps below are more than enough to wire your weather station.
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/schematicFixed.png)
 
