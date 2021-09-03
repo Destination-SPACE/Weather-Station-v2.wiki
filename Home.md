@@ -1,7 +1,7 @@
 # Welcome to the Weather-Station wiki!
 
 ### What is the Destination Weather Station?
-The Destination Weather Station is a Arduino based weather station that collects, displays, and stores tempreture, pressure, and humidity data. This weather station runs on a Seeeduino XIAO by Seeed Studio and uses a custom BME280 weather sensor module to collect data. This data is then saved on a MicroSD card so data can easily be ported to the users computer.
+The Destination Weather Station is a Arduino based weather station that collects, displays, and stores temperature, pressure, and humidity data. This weather station runs on a Seeeduino XIAO by Seeed Studio and uses a custom BME280 weather sensor module to collect data. This data is then saved on a MicroSD card so data can easily be ported to the users computer.
 
 **Note: Some images are out of date. Please read instructions to build the kit correctly.**
 
@@ -21,6 +21,10 @@ Each kit comes with all the materials needed to get started with your Destinatio
 11. Jumper wires
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/parts.jpg)
+
+## Soldering
+
+Some kits may not come with a soldered XIAO or microSD card module. the XIAO uses the two 7 pin headers (these ones are a little shorter) and the microSD card module uses the 6 pin header.
 
 ## Section 1: Laying Out Components
 Breadboards are a common tool used to prototype electronic circuits. They have several *busses* that are used to electrically connect sets of sockets together to allow the current in the circuit to be distributed across several sockets. Below is an image of how these busses are connected on a standard 30 row breadboard. Each socket in a breadboard has a unique name using the corresponding column (a-j) and row (1-30). For example hole **c1** is located in the third column and in the first row. This convention will be used going forward.
@@ -57,7 +61,6 @@ Next we will be wiring together your weather station. Each wire will connect a p
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/schematicFixed.png)
 
 ### OLED Display
-* Note: Some of you may have an OLED display that is different from the instructions or images. Make sure to connect the **VCC** pin to hole **h1** on your breadboard and the **GND** pin to hole **h2**.
 1. Connect a wire from hole **h1** (5V) to **i12** (VCC)
 2. Connect a wire from hole **h2** (GND) to **i13** (GND)
 3. Connect a wire from hole **b6** (SCL) to **i14** (SCL)
@@ -73,7 +76,7 @@ Your breadboard should look like the image below.
 3. Connect a wire from hole **a5** (SDA) to **a22** (SDA)
 4. Connect a wire from hole **a6** (SCL) to **a23** (SDA)
 
-* Please ensure all connections are correct. This sensor has minimal hardware on it and is susceptible to breaking easily if the power pins are connected to the microcontroller incorrectly.
+* Please ensure all connections are correct. This sensor has no hardware to protect against overvoltage is susceptible to breaking easily if the power pins are connected to the microcontroller incorrectly.
 
 Your breadboard should look similar to the image below.
 
@@ -97,7 +100,7 @@ Your weather station is now fully wired and ready to be programmed. In the next 
 One of the benefits of using a XIAO as our microcontroller is that is supports a bootloader where you can drag and drop pre-compiled scripts onto it directly through your file manager like a flash drive! This makes getting started with the XIAO simple and can easily be done on Windows, Mac, and Chrome systems. In order to upload pre-compiled code to your XIAO you need to first put it in bootloader mode. 
 
 ### Entering Bootloader Mode
-To enter bootloader mode begin by connecting your weather to your computer using your USB-C cable. Next you must short the reset pins twice in succession as shown in the GIF below. Only shorting the reset pins once will reset the XIAO, starting the code from the begining.
+To enter bootloader mode begin by connecting your weather to your computer using your USB-C cable. Next you must short the reset pins twice in succession as shown in the GIF below. Only shorting the reset pins once will reset the XIAO, starting the code from the beginning.
 
 ![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/XIAO-reset.gif)
 
