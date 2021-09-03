@@ -8,8 +8,6 @@ The Destination Weather Station is a Arduino based weather station that collects
 ## Getting Started
 Each kit comes with all the materials needed to get started with your Destination Weather Station. Provided in each kit are
 
-### Insert image of kit in bag
-
 1. Seeeduino XIAO
 2. BME280 sensor
 3. OLED display
